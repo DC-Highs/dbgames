@@ -26,11 +26,11 @@
   "author": "Marcuth",
   "license": "MIT",
   "devDependencies": {
-    "@types/node": "^25.3.5",
-    "eslint": "^10.0.2",
+    "@types/node": "^25.6.0",
+    "eslint": "^10.2.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-prettier": "^5.5.5",
-    "prettier": "^3.8.1",
+    "prettier": "^3.8.2",
     "prettier-plugin-sort-imports": "^1.8.11",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
@@ -43,6 +43,6 @@
     "@xcrap/transformer": "^0.3.7"
   },
   "peerDependencies": {
-    "@dchighs/dc-localization": "*"
+    "@dchighs/dc-localization": "^0.0.7"
   }
 }
