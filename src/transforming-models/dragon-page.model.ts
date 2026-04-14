@@ -30,6 +30,11 @@ const attackTransformingModel = new TransformingModel({
             condition: (value) => value === "Original Pain",
             transformer: () => "Archaic Pain",
         }),
+        transform({
+            key: "name",
+            condition: (value) => value === "Enlightening Wisdom",
+            transformer: () => "Enlightenment",
+        }),
     ],
     type: [
         transform({
