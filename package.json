@@ -33,7 +33,7 @@
     "prettier": "^3.8.2",
     "prettier-plugin-sort-imports": "^1.8.11",
     "ts-node": "^10.9.2",
-    "typescript": "^5.9.3"
+    "typescript": "^6.0.3"
   },
   "dependencies": {
     "@dchighs/dc-core": "^0.4.2",
